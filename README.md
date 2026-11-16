@@ -2,7 +2,7 @@
 
 Companion resources for our survey on organizational context.
 
-[🌐 Project Website](https://org-context-survey.github.io/)
+[🌐 Project Website](https://organizational-intelligence.github.io/)
 
 ## Status
 
