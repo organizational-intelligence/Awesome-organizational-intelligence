@@ -6,10 +6,9 @@
   <strong>Awesome Organizational Intelligence</strong><br>How can AI use changing organizational records to understand who can act, carry out the work, and verify what changed?
 </p>
 
-<!-- Add the public OpenReview and Preprint links by wrapping each corresponding badge in its own anchor. -->
 <p align="center">
-  <picture><img src="assets/badges/openreview.png" height="28" alt="Paper · OpenReview (link pending)"></picture>
-  <picture><img src="assets/badges/preprint.png" height="28" alt="Paper · Preprint (link pending)"></picture>
+  <a href="Organizational_Intelligence_Survey.pdf"><img src="assets/badges/paper-pdf.svg" height="28" alt="Paper · PDF"></a>
+  <a href="https://www.preprints.org/manuscript/202612.0462"><img src="assets/badges/preprint.png" height="28" alt="Paper · Preprint"></a>
   <a href="https://organizational-intelligence.github.io/"><img src="assets/badges/website.png" height="28" alt="Project · Website"></a>
 </p>
 
