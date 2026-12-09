@@ -36,8 +36,15 @@
 
 If you use this taxonomy or benchmark analysis, please cite the survey.
 
+[DOI 10.20944/preprints202612.0462.v1](https://doi.org/10.20944/preprints202612.0462.v1) · [BibTeX file](preprints202612.0462.v1.bib)
+
 ```bibtex
-@misc{zhang2026organizationalintelligence,
+@article{202612.0462,
+  doi = {10.20944/preprints202612.0462.v1},
+  url = {https://doi.org/10.20944/preprints202612.0462.v1},
+  year = 2026,
+  month = {December},
+  publisher = {Preprints},
   author = {Xuekun Zhang and Yu Mi and Yan Wang and Yuzhou Chen and
             Yifan Zhu and Zhixuan Chu and Runze Jiang and Yichen Sun and
             Qirui Liu and Licheng Pan and Han Zheng and Boxuan Wang and
@@ -45,9 +52,8 @@ If you use this taxonomy or benchmark analysis, please cite the survey.
             Shuaike Dong and Liu Yang and Zhujun Xue and Boran Jin and
             Zhen Wang and Yitong Yang and Zhen Bi and Dongyuan Li and
             Bingyu Zhu and Longtao Huang and Kui Ren},
-  title  = {From Organizational Context to Reliable Work: A Survey on Organizational Intelligence of {LLM}},
-  year   = {2026},
-  url    = {https://organizational-intelligence.github.io/}
+  title = {From Organizational Context to Reliable Work: A Survey on Organizational Intelligence of LLM},
+  journal = {Preprints}
 }
 ```
 
