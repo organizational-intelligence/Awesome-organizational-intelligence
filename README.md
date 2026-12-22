@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="Organizational_Intelligence_Survey.pdf"><img src="assets/badges/paper-pdf.svg" height="28" alt="Paper · PDF"></a>
+  <a href="Organizational%20Intelligence%2012-22.pdf"><img src="assets/badges/paper-pdf.svg" height="28" alt="Paper · PDF"></a>
   <a href="https://www.preprints.org/manuscript/202612.0462"><img src="assets/badges/preprint.png" height="28" alt="Paper · Preprint"></a>
   <a href="https://organizational-intelligence.github.io/"><img src="assets/badges/website.png" height="28" alt="Project · Website"></a>
 </p>
@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="Organizational_Intelligence_Survey.pdf">Read the English survey (PDF)</a> &nbsp;·&nbsp; <a href="#citation">Cite the survey</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Contribute a paper</a>
+  <a href="Organizational%20Intelligence%2012-22.pdf">Read the English survey (PDF)</a> &nbsp;·&nbsp; <a href="#citation">Cite the survey</a> &nbsp;·&nbsp; <a href="CONTRIBUTING.md">Contribute a paper</a>
 </p>
 
 ---
@@ -63,7 +63,7 @@ If you use this taxonomy or benchmark analysis, please cite the survey.
 
 ## <img src="assets/icons/news.png" width="26" height="26" align="absmiddle" alt=""> News
 
-- **December 2026** · This edition brings together the [English manuscript](Organizational_Intelligence_Survey.pdf), the chapter-aligned reading list and a [comparison of 30 benchmarks](#benchmarks).
+- **December 2026** · This edition brings together the [English manuscript](Organizational%20Intelligence%2012-22.pdf), the chapter-aligned reading list and a [comparison of 30 benchmarks](#benchmarks).
 - **November 23, 2026** · The survey’s literature search covers work through this date. Its review includes 182 research studies and 31 related surveys and conceptual frameworks.
 
 <p align="center">
